@@ -49,6 +49,10 @@ data/*.json
 Datasets/*.csv
 !Datasets/README.md
 
+# Personal documents (keep locally, don't push)
+PRESENTATION_SLIDES.*
+PROJECT_REPORT.*
+
 # Models
 models/*.h5
 models/*.json
