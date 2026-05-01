@@ -1,0 +1,192 @@
+.leaderboard-container {
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  border: 1px solid #374151;
+}
+
+.leaderboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #374151;
+}
+
+.leaderboard-header h2 {
+  color: #f9fafb;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.total-clients {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: linear-gradient(135deg, #3b82f6 0%, #8b5cf6 100%);
+  border-radius: 8px;
+  padding: 12px 20px;
+}
+
+.total-clients .count {
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.total-clients .label {
+  color: #e0e7ff;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.loading, .no-clients {
+  text-align: center;
+  padding: 60px 20px;
+  color: #9ca3af;
+}
+
+.no-clients p {
+  margin: 8px 0;
+}
+
+.no-clients .hint {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.leaderboard-table {
+  margin: 20px 0;
+}
+
+.table-header, .table-row {
+  display: grid;
+  grid-template-columns: 80px 2fr 120px 100px 100px;
+  gap: 16px;
+  align-items: center;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.table-header {
+  background: #374151;
+  font-weight: 600;
+  color: #e5e7eb;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.table-row {
+  background: #1f2937;
+  margin-bottom: 8px;
+  transition: all 0.3s ease;
+  border: 1px solid #374151;
+}
+
+.table-row:hover {
+  transform: translateX(4px);
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.2);
+  border-color: #3b82f6;
+}
+
+.rank-badge {
+  font-size: 24px;
+  display: inline-block;
+}
+
+.institution-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.institution-info .name {
+  color: #f9fafb;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.institution-info .id {
+  color: #9ca3af;
+  font-size: 12px;
+  font-family: 'Courier New', monospace;
+}
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  border: 2px solid;
+  font-size: 12px;
+  font-weight: 600;
+  color: #f9fafb;
+}
+
+.status-icon {
+  font-size: 10px;
+}
+
+.metric-value {
+  color: #f9fafb;
+  font-size: 18px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #10b981 0%, #3b82f6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.leaderboard-footer {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #374151;
+}
+
+.stat {
+  text-align: center;
+  padding: 12px;
+  background: #374151;
+  border-radius: 8px;
+  border: 1px solid #4b5563;
+}
+
+.stat-label {
+  display: block;
+  color: #9ca3af;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.stat-value {
+  display: block;
+  color: #3b82f6;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .table-header, .table-row {
+    grid-template-columns: 60px 1fr 80px;
+    gap: 8px;
+    padding: 12px;
+  }
+  
+  .col-rounds, .col-samples {
+    display: none;
+  }
+  
+  .leaderboard-footer {
+    grid-template-columns: 1fr;
+  }
+}

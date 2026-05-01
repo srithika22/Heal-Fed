@@ -1,0 +1,151 @@
+.comparison-container {
+  background: linear-gradient(135deg, #1f2937 0%, #111827 100%);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+  border: 1px solid #374151;
+}
+
+.comparison-empty {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.comparison-empty p {
+  color: #9ca3af;
+  margin-top: 12px;
+}
+
+.comparison-header {
+  margin-bottom: 24px;
+}
+
+.comparison-header h3 {
+  color: #f9fafb;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.legend-info {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #e5e7eb;
+  font-size: 14px;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.improvement-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #374151;
+}
+
+.improvement-card {
+  background: linear-gradient(135deg, #374151 0%, #1f2937 100%);
+  border-radius: 8px;
+  padding: 20px;
+  border: 1px solid #4b5563;
+  transition: all 0.3s ease;
+}
+
+.improvement-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(59, 130, 246, 0.3);
+  border-color: #3b82f6;
+}
+
+.improvement-card.highlight {
+  background: linear-gradient(135deg, #1e40af 0%, #7c3aed 100%);
+  border-color: #6366f1;
+}
+
+.improvement-card h4 {
+  color: #9ca3af;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.improvement-value {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.local-value {
+  color: #3b82f6;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.global-value {
+  color: #10b981;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.arrow {
+  color: #6b7280;
+  font-size: 20px;
+}
+
+.improvement-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.improvement-badge.positive {
+  background: rgba(16, 185, 129, 0.2);
+  color: #10b981;
+  border: 1px solid #10b981;
+}
+
+.improvement-badge.negative {
+  background: rgba(239, 68, 68, 0.2);
+  color: #ef4444;
+  border: 1px solid #ef4444;
+}
+
+.benefit-text {
+  color: #e0e7ff;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .improvement-summary {
+    grid-template-columns: 1fr;
+  }
+  
+  .legend-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+}
